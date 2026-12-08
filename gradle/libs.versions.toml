@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.4.21"
 compose = "1.12.2"
-compose-material3 = "1.9.0"
+compose-material3 = "1.13.0"
 metro = "0.13.2"
 
 clikt = "5.2.1"
