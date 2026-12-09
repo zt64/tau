@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-compose = "1.12.2"
+compose = "1.13.0"
 compose-material3 = "1.13.0"
 metro = "0.13.2"
 
