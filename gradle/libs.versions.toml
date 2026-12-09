@@ -2,7 +2,7 @@
 kotlin = "2.5.0"
 compose = "1.13.0"
 compose-material3 = "1.13.0"
-metro = "0.13.2"
+metro = "1.6.1"
 
 clikt = "5.2.1"
 tika-core = "4.2.0"
